@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Chu Văn Nhật
+- Mã học viên: 2A202603848
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi ngân sách nhân sự (so với 18 triệu/tháng lương 2 tư vấn viên ca tối) theo gói Hybrid 12.180.000 đ/tháng cho hạn mức 2.100 cuộc hội thoại tư vấn hoàn thành (5.800 đ/cuộc).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có lãi rõ — chi phí đủ 4 lớp (API có cache, retry 8%, hạ tầng, QA nội bộ) là 1.821 đ/cuộc hoàn thành, giá bán 5.800 đ/cuộc đạt biên lãi gộp 68,6% và còn dư 15,1 điểm phần trăm trên ngưỡng sống còn 54,9%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Nhúng thẳng vào Zalo OA/fanpage và phân phối Partner-led qua phần mềm EduManager (1.200 trung tâm, biên sau chia 30% vẫn đạt 55,2%); họ tin nhờ báo cáo eval 70%, cam kết không dùng dữ liệu huấn luyện bằng văn bản và báo cáo tháng bằng lịch học thử và tiền lương tiết kiệm.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Phạm Minh Tâm (bạn cùng lớp)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Ngân sách CAC 100,3 triệu lớn gấp 4 lần chi phí sale 25 triệu, vậy vì sao vẫn chọn Partner-led thay vì tự bán? | Bổ sung rõ giải thích ngay ở ô 3 rằng doanh thu 468,5 USD/tháng nằm trong vùng chết và biên sau chia 30% cho EduManager vẫn giữ 55,2% nên đi qua đối tác né được gánh nặng ứng trước 25 triệu/khách và nuôi đội sales |
+| Nếu phụ huynh đòi gặp người thật hoặc bot không trả lời được thì trung tâm có phải trả tiền cuộc đó không? | Làm rõ ngay ở ô 4 mục "Bịa?" và báo cáo tháng rằng 900 ca khó chuyển người đều không bị tính phí |

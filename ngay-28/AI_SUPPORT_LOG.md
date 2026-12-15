@@ -1,7 +1,12 @@
 # Nhật ký hỗ trợ AI
 
-Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **Từ chối** hay **Một phần**, và vì sao. Mọi con số AI đưa ra, đối chiếu lại bằng công thức trong Sheet; phép tính nào lệch thì ghi vào đây. Không trừ điểm vì dùng AI nhiều, chỉ trừ khi khai thiếu hoặc chép nguyên văn AI mà không kiểm. Xem [ví dụ](../docs/08-tram-6-one-pager-va-nop.md#ai-log).
+Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **Từ chối** hay **Một phần**, và vì sao. Mọi con số AI đưa ra, đối chiếu lại bằng công thức trong Sheet; phép tính nào lệch thì ghi vào đây.
 
 | Prompt | AI nói | Quyết định | Vì sao |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Trạm 2 · Value metric | Đề xuất bán theo Outcome "mỗi học viên đóng học phí" để tăng giá bán và dẫn giá của một số đối thủ chatbot không kèm link kiểm chứng | Từ chối | Attribution cho việc chốt đóng học phí 6 triệu chỉ ở mức trung bình (phụ thuộc giáo viên dạy thử và sale gọi chốt), rất dễ tranh cãi hóa đơn; ngoài ra đã tự mở trang giá Intercom và Tidio ngày 15/12/2026 thay vì dùng số AI nhớ |
+| Trạm 2 · Value metric | Đề xuất gói Hybrid (gói nền tháng kèm hạn mức số cuộc hội thoại hoàn thành, vượt hạn mức tính thêm theo cuộc) để vừa dễ dự trù ngân sách cho chủ trung tâm vừa chặn lỗ khi lượng tin nhắn tăng đột biến | Chấp nhận | Phù hợp thói quen chi tiêu ngân sách nhân sự của trung tâm tiếng Anh Việt Nam và bảo vệ biên lãi gộp 68,6% vào mùa tuyển sinh |
+| Trạm 3 · CFO stress test | Cảnh báo nếu chuyển sang Biến thể HITL B (startup tự nhận 900 ca chuyển người, tốn thêm 5.400.000 đ/tháng) thì tổng chi phí vọt lên 9.223.392 đ/tháng, chi phí mỗi job hoàn thành tăng lên 4.392 đ và giá sàn 3× (13.176 đ) vượt xa giá trần nhân công | Chấp nhận | Đã kiểm lại trực tiếp bằng công thức ở ô `cost!B36` (`5.400.000 đ`), khẳng định chọn Biến thể HITL A là bắt buộc để giữ chi phí ở mức `1.821 đ/job` |
+| Trạm 3 · CFO stress test | Gợi ý nâng tỷ lệ retry lên 20% để "an toàn hơn" vì API giờ cao điểm hay lỗi | Từ chối | Không có căn cứ từ đề bài A; giữ đúng mức 8% (`160.992 đ/tháng`) theo dữ liệu đề bài và chỉ điều chỉnh khi có log đo thực tế ở tháng 1 |
+| Trạm 4 · Kênh GTM | Phản biện rằng nếu chỉ dựa vào hoa hồng 30% thì đối tác EduManager chưa chắc chủ động đẩy sản phẩm, cần làm rõ lợi ích giữ chân khách hàng và đo số trung tâm thật sự bật bot thay vì số trung tâm nghe giới thiệu | Một phần | Chấp nhận bổ sung lợi ích tăng retention cho EduManager và dùng chỉ số "trung tâm thật sự bật bot" cho tháng 2–3, nhưng vẫn giữ tháng 1 làm tận tay 5 trung tâm trước khi đẩy qua đối tác |
+| Trạm 6 · Investor review | Nhận xét câu định vị và bảng báo cáo tháng cần gắn chặt số tiền tiết kiệm ròng so với quỹ lương 18 triệu/tháng để người duyệt chi hiểu ngay trong 2 phút | Chấp nhận | Đã đưa rõ con số tiết kiệm `5.820.000 đ/tháng` và `180 lịch học thử` vào cả `5-trust.md` lẫn `ONE-PAGER.md` |
